@@ -1,0 +1,32 @@
+# Template for ~/.config/sales-message-triage/site.toml (0600).
+# Replace the placeholders locally and use existing credential stores.
+
+[patrol]
+directory = "/path/to/patrol-snapshots"
+wechat_snapshot = "wechat.json"
+wechat_mapping = "case-mapping.json"
+im_snapshot = "im.json"
+mail_snapshot = "mail.json"
+
+[awx_primary]
+# RFC 5737 documentation address. Use the exact approved AWX address.
+host = "192.0.2.10"
+port = 8080
+credential_file = "/path/to/existing-provider-config.json"
+credential_server = "example-awx"
+
+[awx_employee]
+host = "wechat-reader.example.invalid"
+user = "reader"
+# jump_host = "relay.example.invalid"
+# jump_user = "relay"
+common_sh = "/path/to/instance-helper.sh"
+instance = ""
+python = "/path/to/python3"
+default_port = 8080
+
+[feishu]
+host = "im-reader.example.invalid"
+user = "reader"
+lark_cli = "/path/to/lark-cli"
+expected_user_name = "Example User"

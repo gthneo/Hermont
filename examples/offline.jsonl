@@ -1,0 +1,3 @@
+{"source":"wechat","account":"example-wechat","chat_id":"example-chat","id":"example-1","text":"演示改到周三下午。","case_id":"example-case"}
+{"source":"feishu_im","account":"example-im","chat_id":"example-im-chat","id":"example-2","text":"正式采购单已签发。","case_id":"example-case"}
+{"source":"email","account":"example-mail","chat_id":"example-thread","id":"example-3","text":"已汇出，等银行回单。","case_id":"example-case"}
